@@ -1,0 +1,19 @@
+{
+  "name": "Boolean Logic Minimizer",
+  "short_name": "Logic Minimizer",
+  "description": "可驗證的 Quine–McCluskey 與 Petrick 布林函數最小化工具。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f0e9",
+  "theme_color": "#17223b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
