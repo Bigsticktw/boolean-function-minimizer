@@ -1,0 +1,12 @@
+dist
+coverage
+playwright-report
+test-results
+Boolean Minimizer.apk
+android
+ios
+windows11
+icons.json
+legacy
+報告書.md
+測資.md
